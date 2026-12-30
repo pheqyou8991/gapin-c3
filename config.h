@@ -1,0 +1,34 @@
+#ifndef _BOARD_CONFIG_H_
+#define _BOARD_CONFIG_H_
+
+#include <driver/gpio.h>
+
+// Audio duplex: mic dan ampli berbagi BCLK + WS
+#define AUDIO_INPUT_SAMPLE_RATE  24000
+#define AUDIO_OUTPUT_SAMPLE_RATE 24000
+#define AUDIO_I2S_GPIO_BCLK GPIO_NUM_4
+#define AUDIO_I2S_GPIO_WS   GPIO_NUM_5
+#define AUDIO_I2S_GPIO_DIN  GPIO_NUM_6
+#define AUDIO_I2S_GPIO_DOUT GPIO_NUM_7
+
+// Tombol
+#define BOOT_BUTTON_GPIO    GPIO_NUM_9
+
+// LCD GC9A01
+#define DISPLAY_SPI_SCK_PIN   GPIO_NUM_3
+#define DISPLAY_SPI_MOSI_PIN  GPIO_NUM_10
+#define DISPLAY_DC_PIN        GPIO_NUM_2
+#define DISPLAY_SPI_CS_PIN    GPIO_NUM_8
+#define DISPLAY_RST_PIN       GPIO_NUM_21
+#define DISPLAY_BACKLIGHT_PIN GPIO_NUM_20
+#define DISPLAY_BACKLIGHT_OUTPUT_INVERT false
+
+#define DISPLAY_WIDTH    240
+#define DISPLAY_HEIGHT   240
+#define DISPLAY_MIRROR_X true
+#define DISPLAY_MIRROR_Y false
+#define DISPLAY_SWAP_XY  false
+#define DISPLAY_OFFSET_X 0
+#define DISPLAY_OFFSET_Y 0
+
+#endif
